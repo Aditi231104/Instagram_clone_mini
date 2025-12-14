@@ -1,0 +1,162 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #fafafa;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-bottom: 1px solid #dbdbdb;
+  background-color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header .logo {
+  font-weight: bold;
+  font-size: 24px;
+}
+
+header input {
+  flex: 1;
+  margin: 0 20px;
+  padding: 5px 10px;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+}
+
+header .nav-icons span {
+  margin-left: 15px;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+/* Layout */
+main {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.feed {
+  flex: 2;
+}
+
+.sidebar {
+  flex: 1;
+  border-left: 1px solid #dbdbdb;
+  padding-left: 20px;
+}
+
+.sidebar h3 {
+  margin-bottom: 10px;
+}
+
+.sidebar ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.sidebar button {
+  background-color: #0095f6;
+  color: #fff;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Post Card */
+.post {
+  border: 1px solid #dbdbdb;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background-color: #fff;
+  overflow: hidden;
+}
+
+.post-header, .post-footer {
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.post img {
+  width: 100%;
+  display: block;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+/* Footer buttons */
+.post-footer button {
+  cursor: pointer;
+  padding: 5px 10px;
+  border: none;
+  background-color: transparent;
+  font-size: 18px;
+}
+
+.like-btn.liked {
+  color: red;
+}
+
+/* Comments */
+.comments {
+  margin-top: 5px;
+}
+
+.comments p {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.add-comment {
+  display: flex;
+  margin-top: 5px;
+}
+
+.add-comment input {
+  flex: 1;
+  padding: 5px;
+  border: 1px solid #dbdbdb;
+  border-radius: 5px;
+}
+
+.add-comment button {
+  padding: 5px 10px;
+  margin-left: 5px;
+  background-color: #0095f6;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+  .sidebar {
+    border-left: none;
+    padding-left: 0;
+    margin-top: 20px;
+  }
+}
